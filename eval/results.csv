@@ -1,0 +1,41 @@
+id,question,expected,system,correct,seconds,llm_calls,replans,critic_rejections,status,fault_mode
+1,Which region has the highest total profit?,West,multi-agent,True,0.028,4,0,0,done,none
+1,Which region has the highest total profit?,West,single-agent,True,0.02,2,0,0,done,none
+2,Which product category has the lowest total sales?,Office Supplies,multi-agent,True,0.027,4,0,0,done,none
+2,Which product category has the lowest total sales?,Office Supplies,single-agent,True,0.022,2,0,0,done,none
+3,How many orders were placed in 2017?,15206,multi-agent,True,0.017,3,0,0,done,none
+3,How many orders were placed in 2017?,15206,single-agent,True,0.014,2,0,0,done,none
+4,What is the total sales amount in 2018?,4597530,multi-agent,True,0.017,4,0,0,done,sql_typo
+4,What is the total sales amount in 2018?,4597530,single-agent,False,0.002,1,0,0,failed,sql_typo
+5,Which customer segment has the highest average profit per order?,Home Office,multi-agent,True,0.027,4,0,0,done,none
+5,Which customer segment has the highest average profit per order?,Home Office,single-agent,True,0.021,2,0,0,done,none
+6,Which sub-category has the highest total quantity sold?,Binders,multi-agent,True,0.025,4,0,0,done,none
+6,Which sub-category has the highest total quantity sold?,Binders,single-agent,True,0.019,2,0,0,done,none
+7,What is the average discount across all orders? Give it as a decimal.,0.11,multi-agent,True,0.01,3,0,0,done,none
+7,What is the average discount across all orders? Give it as a decimal.,0.11,single-agent,True,0.007,2,0,0,done,none
+8,Which year had the highest total profit?,2018,multi-agent,True,0.035,4,0,0,done,none
+8,Which year had the highest total profit?,2018,single-agent,True,0.03,2,0,0,done,none
+9,Which region has the lowest average discount?,Central,multi-agent,True,0.025,4,0,0,done,none
+9,Which region has the lowest average discount?,Central,single-agent,True,0.02,2,0,0,done,none
+10,How many orders had a negative profit?,18709,multi-agent,True,0.012,3,0,0,done,none
+10,How many orders had a negative profit?,18709,single-agent,True,0.008,2,0,0,done,none
+11,What is the total profit of the Technology category?,895626,multi-agent,True,0.011,4,0,0,done,sql_typo
+11,What is the total profit of the Technology category?,895626,single-agent,False,0.002,1,0,0,failed,sql_typo
+12,Which month of 2018 had the highest total sales? Answer with the month name.,May,multi-agent,True,0.03,6,1,0,done,empty_replan
+12,Which month of 2018 had the highest total sales? Answer with the month name.,May,single-agent,True,0.008,2,0,0,done,empty_replan
+13,What is the average sales value of an order in the West region?,271.04,multi-agent,True,0.011,4,0,1,done,hallucinate_report
+13,What is the average sales value of an order in the West region?,271.04,single-agent,False,0.007,2,0,0,done,hallucinate_report
+14,Which category has the highest profit margin (total profit divided by total sales)?,Technology,multi-agent,True,0.027,5,0,0,done,sql_typo
+14,Which category has the highest profit margin (total profit divided by total sales)?,Technology,single-agent,False,0.002,1,0,0,failed,sql_typo
+15,How many orders were placed in the Consumer segment?,30127,multi-agent,True,0.01,3,0,0,done,none
+15,How many orders were placed in the Consumer segment?,30127,single-agent,True,0.008,2,0,0,done,none
+16,Which region had the most orders in 2016?,West,multi-agent,True,0.025,6,1,0,done,empty_replan
+16,Which region had the most orders in 2016?,West,single-agent,True,0.007,2,0,0,done,empty_replan
+17,What is the highest single-order sales value?,3973.51,multi-agent,True,0.011,3,0,0,done,none
+17,What is the highest single-order sales value?,3973.51,single-agent,True,0.007,2,0,0,done,none
+18,Which category had the largest increase in total sales from 2017 to 2018?,Technology,multi-agent,True,0.045,5,0,1,done,hallucinate_report
+18,Which category had the largest increase in total sales from 2017 to 2018?,Technology,single-agent,False,0.04,2,0,0,done,hallucinate_report
+19,What percentage of total sales comes from the East region? Give one decimal place.,28.1,multi-agent,True,0.015,3,0,0,done,rounding_edge
+19,What percentage of total sales comes from the East region? Give one decimal place.,28.1,single-agent,True,0.009,2,0,0,done,rounding_edge
+20,How many distinct sub-categories are there?,9,multi-agent,True,0.012,3,0,0,done,none
+20,How many distinct sub-categories are there?,9,single-agent,True,0.009,2,0,0,done,none

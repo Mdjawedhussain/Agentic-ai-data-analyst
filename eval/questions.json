@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "Which region has the highest total profit?",
+    "answer": "West"
+  },
+  {
+    "id": 2,
+    "question": "Which product category has the lowest total sales?",
+    "answer": "Office Supplies"
+  },
+  {
+    "id": 3,
+    "question": "How many orders were placed in 2017?",
+    "answer": "15206"
+  },
+  {
+    "id": 4,
+    "question": "What is the total sales amount in 2018?",
+    "answer": "4597530"
+  },
+  {
+    "id": 5,
+    "question": "Which customer segment has the highest average profit per order?",
+    "answer": "Home Office"
+  },
+  {
+    "id": 6,
+    "question": "Which sub-category has the highest total quantity sold?",
+    "answer": "Binders"
+  },
+  {
+    "id": 7,
+    "question": "What is the average discount across all orders? Give it as a decimal.",
+    "answer": "0.11"
+  },
+  {
+    "id": 8,
+    "question": "Which year had the highest total profit?",
+    "answer": "2018"
+  },
+  {
+    "id": 9,
+    "question": "Which region has the lowest average discount?",
+    "answer": "Central"
+  },
+  {
+    "id": 10,
+    "question": "How many orders had a negative profit?",
+    "answer": "18709"
+  },
+  {
+    "id": 11,
+    "question": "What is the total profit of the Technology category?",
+    "answer": "895626"
+  },
+  {
+    "id": 12,
+    "question": "Which month of 2018 had the highest total sales? Answer with the month name.",
+    "answer": "May"
+  },
+  {
+    "id": 13,
+    "question": "What is the average sales value of an order in the West region?",
+    "answer": "271.04"
+  },
+  {
+    "id": 14,
+    "question": "Which category has the highest profit margin (total profit divided by total sales)?",
+    "answer": "Technology"
+  },
+  {
+    "id": 15,
+    "question": "How many orders were placed in the Consumer segment?",
+    "answer": "30127"
+  },
+  {
+    "id": 16,
+    "question": "Which region had the most orders in 2016?",
+    "answer": "West"
+  },
+  {
+    "id": 17,
+    "question": "What is the highest single-order sales value?",
+    "answer": "3973.51"
+  },
+  {
+    "id": 18,
+    "question": "Which category had the largest increase in total sales from 2017 to 2018?",
+    "answer": "Technology"
+  },
+  {
+    "id": 19,
+    "question": "What percentage of total sales comes from the East region? Give one decimal place.",
+    "answer": "28.1"
+  },
+  {
+    "id": 20,
+    "question": "How many distinct sub-categories are there?",
+    "answer": "9"
+  }
+]
